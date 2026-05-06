@@ -1,0 +1,36 @@
+Fake News Detection Using Machine Learning
+
+*Project Overview
+This project is a Fake News Detection System developed using Python and Machine Learning techniques.
+The model analyzes news articles and predicts whether the news is REAL or FAKE.
+
+*Objective
+Detect fake news articles automatically
+Apply NLP techniques to textual data
+Build and train a machine learning classification model
+Evaluate model accuracy and prediction performance
+
+*Technologies Used
+Python
+Google Colab
+Pandas
+NumPy
+Scikit-learn
+Matplotlib
+Seaborn
+
+*Features
+Fake vs Real News Classification
+NLP-based text processing
+TF-IDF feature extraction
+Machine Learning prediction model
+User input prediction function
+
+*Concepts Used
+Natural Language Processing (NLP)
+TF-IDF Vectorization
+Logistic Regression
+Text Classification
+
+Author
+Riddhi Agre
